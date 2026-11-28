@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "module": "guzhenren/yiyi",
+  "kind": "user-provided image collection",
+  "origin": "User-selected local image files, copied without modification",
+  "creation_tool": "NOT_VERIFIED",
+  "image_count": 4,
+  "total_bytes": 11154355,
+  "filename_policy": "Original supplied names and numbering preserved",
+  "license": {
+    "image_reuse_license": "NOT_SEPARATELY_DECLARED",
+    "underlying_characters_and_setting": "Rights are not granted by this project",
+    "notice": "See README.md; the original-asset MIT declaration does not license this image collection"
+  },
+  "files": [
+    {
+      "file": "01.png",
+      "sha256": "ccfa01f5be4c1d0a51e9f19702807ef5d44d6928687fa5836c43bbfffc3f3cc6",
+      "bytes": 2774503,
+      "width": 941,
+      "height": 1672,
+      "format": "PNG"
+    },
+    {
+      "file": "02.png",
+      "sha256": "ae9a08e1c2f191552278fb5b338d60be3184fa17a7ff85f4845eb99b1c2d3057",
+      "bytes": 2503421,
+      "width": 941,
+      "height": 1672,
+      "format": "PNG"
+    },
+    {
+      "file": "03.png",
+      "sha256": "eedb04f07352f9527e087303213d706c544aa658251389d8b55bbb691d345f8e",
+      "bytes": 3234739,
+      "width": 941,
+      "height": 1672,
+      "format": "PNG"
+    },
+    {
+      "file": "04.png",
+      "sha256": "cd09772c3f851bacf0363bbec091793df5e28ddd82d23272ea2d9bcf8905a7ca",
+      "bytes": 2641692,
+      "width": 941,
+      "height": 1672,
+      "format": "PNG"
+    }
+  ]
+}
