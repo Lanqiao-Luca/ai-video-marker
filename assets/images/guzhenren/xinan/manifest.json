@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "module": "guzhenren/xinan",
+  "kind": "user-provided image collection",
+  "origin": "User-selected local image files, copied without modification",
+  "creation_tool": "NOT_VERIFIED",
+  "image_count": 4,
+  "total_bytes": 10385925,
+  "filename_policy": "Original supplied names and numbering preserved",
+  "license": {
+    "image_reuse_license": "NOT_SEPARATELY_DECLARED",
+    "underlying_characters_and_setting": "Rights are not granted by this project",
+    "notice": "See README.md; the original-asset MIT declaration does not license this image collection"
+  },
+  "files": [
+    {
+      "file": "G01.png",
+      "sha256": "d668c17bdcc234ea080f0c74f18a05a6a8c4551b32cf333c8865731f51d0a039",
+      "bytes": 2536349,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "G02.png",
+      "sha256": "321127dbbdb3d2b1cad3a1efbe6b84cd6105d8f352e7aa3905f8496229637de5",
+      "bytes": 2575055,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "G03.png",
+      "sha256": "86f6ecd67d8d5da8847502c9281d5faed2348545915aec919d20348714cfbe87",
+      "bytes": 2683040,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "G04.png",
+      "sha256": "03b3d1960db5749af0318f99b9a8356095f60fa4cff840c59c03a1b63d9cc74c",
+      "bytes": 2591481,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    }
+  ]
+}
