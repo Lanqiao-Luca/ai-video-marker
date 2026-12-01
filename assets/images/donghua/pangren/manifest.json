@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "module": "donghua/pangren",
+  "kind": "user-provided image collection",
+  "origin": "User-selected local image files, copied without modification",
+  "creation_tool": "NOT_VERIFIED",
+  "image_count": 4,
+  "total_bytes": 9776626,
+  "filename_policy": "Original supplied names and numbering preserved",
+  "license": {
+    "image_reuse_license": "NOT_SEPARATELY_DECLARED",
+    "underlying_characters_and_setting": "Rights are not granted by this project",
+    "notice": "See README.md; repository MIT license does not license this image collection"
+  },
+  "files": [
+    {
+      "file": "01.png",
+      "sha256": "72b15f991ddf3e1ffb3388ef5691dac8619b1923453df49d3f700555919ae810",
+      "bytes": 2226078,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "02.png",
+      "sha256": "6136afd26a92915ebbdd36b0fdeaebab11bd32a097b2991712d32f7e501ee2f2",
+      "bytes": 2669199,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "03.png",
+      "sha256": "777908131587a71f157c5256d14c04493d5c66e23d8d78c084e7898a6708cc6f",
+      "bytes": 2156309,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    {
+      "file": "04.png",
+      "sha256": "9151071a4dbd6d30342f1e309d4d3c36473f5f417285a1b15809e33577aecb64",
+      "bytes": 2725040,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    }
+  ]
+}

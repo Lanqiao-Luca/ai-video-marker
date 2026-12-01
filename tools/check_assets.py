@@ -55,7 +55,8 @@ TOPICS = (TOPIC, 'assets/images/蛊真人/柳贯一/manifest.json',
           'assets/images/guzhenren/langqun/manifest.json',
           'assets/images/guzhenren/manli/manifest.json',
           'assets/images/guzhenren/yiyi/manifest.json',
-          'assets/images/guzhenren/xinan/manifest.json')
+          'assets/images/guzhenren/xinan/manifest.json',
+          'assets/images/donghua/pangren/manifest.json')
 
 
 def safe(root, relative):
