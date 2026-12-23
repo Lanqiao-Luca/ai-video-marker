@@ -2,7 +2,7 @@
 
 # ai-video-marker：AI 视频制作与 AIGC 创作工作流
 
-用 AI 制作视频，从创意、分镜、素材到动画、配乐与导出，按流程做出可以修改、可以接续的短片。这套 AI Video Creation Workflow 提供可运行的 Python 像素动画示例、AI 漫画案例，以及 Blender 分层动画与剪映制作方法。
+按这套 AI 视频制作与 AI 漫剧工作流，从分镜、画面和配乐走到剪映导出。[《雨夜最后一班电车》制作案例](examples/reference-comic/README.md)展示了如何把六幅漫画做成约 30 秒的短片。仓库还提供可运行的 Python 像素动画示例和 Blender 分层动画方法。
 
 ## 仓库里有什么
 
