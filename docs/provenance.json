@@ -1175,8 +1175,8 @@
       "source": "standards/画面提速与场景增补.md",
       "source_sha256": "5206d2208e2fecc715e25cca014c5f5820a2488232467541e5cdecbf1d16ea6a",
       "target": "standards/画面提速与场景增补.md",
-      "target_sha256": "fa5153e12a238c4ae6c1719794d1c693492bc1ffc72019fe320526fecf6d4fdb",
-      "adaptation": "0.5.0选择性公开适配：连续嵌套/速度默认及必要相邻接口；移除私人案例、预设、反馈与运行依赖，不含媒体或专用分支",
+      "target_sha256": "4598dc4bc607163bab24b6bc23836b115284d8d887c90f097c87c4f2d0045436",
+      "adaptation": "在既有公开适配基础上，依据 AN13 的阅读时间保护和同版本验收原则，增写字幕可读时段与字速复核方法及虚构示例。",
       "source_version": "V1.1.0",
       "prior_adaptations": [
         {
@@ -1186,6 +1186,14 @@
           "target_sha256": "6ac57857ccf36b67a8fdc0363f7ca0e6e7ea28babe4da8efef3c6f08e6045e5c",
           "adaptation": "0.4.0选择性公开适配；保状态/授权与真实执行边界，公共覆盖条件单源，去除私人来源/案例/运行时；空格式不代表实际制作",
           "source_version": "V1.0.0"
+        },
+        {
+          "source": "standards/画面提速与场景增补.md",
+          "source_sha256": "5206d2208e2fecc715e25cca014c5f5820a2488232467541e5cdecbf1d16ea6a",
+          "target": "standards/画面提速与场景增补.md",
+          "target_sha256": "fa5153e12a238c4ae6c1719794d1c693492bc1ffc72019fe320526fecf6d4fdb",
+          "adaptation": "0.5.0选择性公开适配：连续嵌套/速度默认及必要相邻接口；移除私人案例、预设、反馈与运行依赖，不含媒体或专用分支",
+          "source_version": "V1.1.0"
         }
       ]
     },
