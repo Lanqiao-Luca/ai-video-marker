@@ -89,13 +89,27 @@
       "source": "standards/声音色彩与交付验收.md",
       "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
       "target": "standards/声音色彩与交付验收.md",
-      "target_sha256": "7e31116693876297bce6f0cd6ed19dff5df12cd1f01eded80c5cc6e24998415d",
-      "adaptation": "0.2.0增量公开适配；保留原公开行为/素材策略与来源，消费当前源的题材、观看信息、风险覆盖、单源事件、位置交接或接续增量；移除私人实例及私有运行依赖",
+      "target_sha256": "5dceee4853e488a77e4f60a9b9a2ad75abfc5545807d85cacd266d6110176147",
+      "adaptation": "在原公开适配基础上，依据 AN05 的统一事件和预期偏移原则，增写多事件音画误差检查及虚构时间数据。",
       "previous_baseline": {
         "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
         "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
       },
-      "source_version": "V1.0.3"
+      "source_version": "V1.0.3",
+      "prior_adaptations": [
+        {
+          "source": "standards/声音色彩与交付验收.md",
+          "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
+          "target": "standards/声音色彩与交付验收.md",
+          "target_sha256": "7e31116693876297bce6f0cd6ed19dff5df12cd1f01eded80c5cc6e24998415d",
+          "adaptation": "0.2.0增量公开适配；保留原公开行为/素材策略与来源，消费当前源的题材、观看信息、风险覆盖、单源事件、位置交接或接续增量；移除私人实例及私有运行依赖",
+          "previous_baseline": {
+            "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
+            "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
+          },
+          "source_version": "V1.0.3"
+        }
+      ]
     },
     {
       "source": "standards/版本资产与返工.md",
