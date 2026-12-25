@@ -77,13 +77,27 @@
       "source": "standards/代表镜头与动作制作.md",
       "source_sha256": "2902c6ad88c822cb2d82dc175cdfb738537d3494bd8bd55043fbfdad8795b7a3",
       "target": "standards/代表镜头与动作制作.md",
-      "target_sha256": "d5059ae48c417108956a888f7ab4d1cd1f089f900f84db71008efcd77f0a43c9",
-      "adaptation": "0.2.0增量公开适配；保留原公开行为/素材策略与来源，消费当前源的题材、观看信息、风险覆盖、单源事件、位置交接或接续增量；移除私人实例及私有运行依赖",
+      "target_sha256": "577725f03a07ee07dd25442dbbc6312b71d291c84c9ddd09887fda7f27d6d447",
+      "adaptation": "沿用 AN04 的代表试段风险覆盖原则，增写按帧划定风险、合并重叠区间和记录覆盖关系的虚构示例。",
       "previous_baseline": {
         "source_sha256": "7862c7adcfbca4f9b8689fa7a621d5d14ce9a60868487a442a601f9b068cb461",
         "target_sha256": "a846df566d33ed45f980f2d4cc47ff9a46ee0074851727f9637dbe0ab84bcfd8"
       },
-      "source_version": "V1.2.2"
+      "source_version": "V1.2.2",
+      "prior_adaptations": [
+        {
+          "source": "standards/代表镜头与动作制作.md",
+          "source_sha256": "2902c6ad88c822cb2d82dc175cdfb738537d3494bd8bd55043fbfdad8795b7a3",
+          "target": "standards/代表镜头与动作制作.md",
+          "target_sha256": "d5059ae48c417108956a888f7ab4d1cd1f089f900f84db71008efcd77f0a43c9",
+          "adaptation": "0.2.0增量公开适配；保留原公开行为/素材策略与来源，消费当前源的题材、观看信息、风险覆盖、单源事件、位置交接或接续增量；移除私人实例及私有运行依赖",
+          "previous_baseline": {
+            "source_sha256": "7862c7adcfbca4f9b8689fa7a621d5d14ce9a60868487a442a601f9b068cb461",
+            "target_sha256": "a846df566d33ed45f980f2d4cc47ff9a46ee0074851727f9637dbe0ab84bcfd8"
+          },
+          "source_version": "V1.2.2"
+        }
+      ]
     },
     {
       "source": "standards/声音色彩与交付验收.md",
