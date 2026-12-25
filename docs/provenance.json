@@ -130,8 +130,8 @@
       "source_sha256": "ddc731f932e4c7049060dda11dc4632d2c36093d4b9d8cf5bc6a35e9f24510da",
       "source_version": "V1.2.2",
       "target": "standards/版本资产与返工.md",
-      "target_sha256": "cc94b72987f8609579f1130afd1e1d9ce71b7b1023f1affa2aeefc9122d06777",
-      "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行",
+      "target_sha256": "7c420df439fd195a170ca8873c636d9cdd88539c2e0f0943a4d5e80414271417",
+      "adaptation": "沿用 AN06 的局部返工原则，增写逐项追踪素材替换影响的依赖表和虚构示例。",
       "prior_adaptations": [
         {
           "source": "standards/版本资产与返工.md",
@@ -139,6 +139,14 @@
           "target": "standards/版本资产与返工.md",
           "target_sha256": "a8c659489fe4061fb9b2943b446b38b1072df3d7675f4695061bb8c874c61219",
           "adaptation": "公开适配；保留制作方法和候选身份，移除个人事实、历史案例依赖及私有治理运行接口"
+        },
+        {
+          "source": "standards/版本资产与返工.md",
+          "source_sha256": "ddc731f932e4c7049060dda11dc4632d2c36093d4b9d8cf5bc6a35e9f24510da",
+          "source_version": "V1.2.2",
+          "target": "standards/版本资产与返工.md",
+          "target_sha256": "cc94b72987f8609579f1130afd1e1d9ce71b7b1023f1affa2aeefc9122d06777",
+          "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
         }
       ]
     },
