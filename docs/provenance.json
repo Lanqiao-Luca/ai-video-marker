@@ -186,8 +186,18 @@
       "source": "standards/渲染和工具异常恢复.md",
       "source_sha256": "fee71a0b5af6c872ab3c8afecb054766c1f43141f8a65cfc7775f48553e2f1a5",
       "target": "standards/渲染和工具异常恢复.md",
-      "target_sha256": "e5248220a32df2fb94a624f68e8b4f17c0043ca3df5a442247428730d2965fe1",
-      "adaptation": "公开适配；保留制作方法和候选身份，移除个人事实、历史案例依赖及私有治理运行接口"
+      "target_sha256": "8ced87c935275e18794c1f46810e0cd6f1338c8df56d35324019901a58ec0322",
+      "adaptation": "沿用 AN09 对部分输出的验收和受控恢复，增写按帧清单定位中断后的补帧区间及虚构案例。",
+      "prior_adaptations": [
+        {
+          "source": "standards/渲染和工具异常恢复.md",
+          "source_sha256": "fee71a0b5af6c872ab3c8afecb054766c1f43141f8a65cfc7775f48553e2f1a5",
+          "target": "standards/渲染和工具异常恢复.md",
+          "target_sha256": "e5248220a32df2fb94a624f68e8b4f17c0043ca3df5a442247428730d2965fe1",
+          "adaptation": "公开适配；保留制作方法和候选身份，移除个人事实、历史案例依赖及私有治理运行接口"
+        }
+      ],
+      "source_version": "V1.0.2"
     },
     {
       "source": "standards/动作因果与场内节奏.md",
