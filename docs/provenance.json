@@ -1339,8 +1339,18 @@
       "source_sha256": "7a71ef13bb9afb72e65754f5e3632a75161860fa62e8ad1323cc8985dba94c5f",
       "source_version": "V1.0.0",
       "target": "standards/动作采样与渲染缓存.md",
-      "target_sha256": "9ea43f4c832380f8ec0cecae6f2902e84f07a500503bdfbb9aa233e01e4d508a",
-      "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+      "target_sha256": "d9c680b57f4ad587e4950f7b8902e47798a4a45c195c91caf029e8091940b5b1",
+      "adaptation": "沿用 BL03 的源帧与输出帧时间映射，增写持帧时长、非整数切点和虚构帧表。",
+      "prior_adaptations": [
+        {
+          "source": "standards/动作采样与渲染缓存.md",
+          "source_sha256": "7a71ef13bb9afb72e65754f5e3632a75161860fa62e8ad1323cc8985dba94c5f",
+          "source_version": "V1.0.0",
+          "target": "standards/动作采样与渲染缓存.md",
+          "target_sha256": "9ea43f4c832380f8ec0cecae6f2902e84f07a500503bdfbb9aa233e01e4d508a",
+          "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+        }
+      ]
     },
     {
       "source": "standards/角色表演与曲线精修.md",
