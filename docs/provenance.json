@@ -111,8 +111,8 @@
       "source": "standards/声音色彩与交付验收.md",
       "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
       "target": "standards/声音色彩与交付验收.md",
-      "target_sha256": "01b17c58f308608d2aa646081f00f9b6d42923db1fdc4a20718583e943e57622",
-      "adaptation": "沿用 AN05 的转换与标签检验方法，增写用三个灰阶亮度值对照导出范围的虚构案例。",
+      "target_sha256": "a8d96f64493d83513fbb0f351191a4a0353a3dadf33f2d80aa9d7784572bcd5d",
+      "adaptation": "按 AN05 的最终声道与音轨复测要求，独立编写单声道折叠检查及虚构样本。",
       "previous_baseline": {
         "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
         "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
@@ -137,6 +137,18 @@
           "target": "standards/声音色彩与交付验收.md",
           "target_sha256": "5dceee4853e488a77e4f60a9b9a2ad75abfc5545807d85cacd266d6110176147",
           "adaptation": "在原公开适配基础上，依据 AN05 的统一事件和预期偏移原则，增写多事件音画误差检查及虚构时间数据。",
+          "previous_baseline": {
+            "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
+            "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
+          },
+          "source_version": "V1.0.3"
+        },
+        {
+          "source": "standards/声音色彩与交付验收.md",
+          "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
+          "target": "standards/声音色彩与交付验收.md",
+          "target_sha256": "01b17c58f308608d2aa646081f00f9b6d42923db1fdc4a20718583e943e57622",
+          "adaptation": "沿用 AN05 的转换与标签检验方法，增写用三个灰阶亮度值对照导出范围的虚构案例。",
           "previous_baseline": {
             "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
             "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
