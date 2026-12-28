@@ -1331,8 +1331,18 @@
       "source_sha256": "8c2d7a2aaf1f952315a8e4e2e190f3d93a3bae4b70097dd104ee8888cf0f9e94",
       "source_version": "V1.0.0",
       "target": "standards/可重建场景与镜头.md",
-      "target_sha256": "7d325eec4897cbc0645156f20842572a28b132d1a026829049db1b3960c61614",
-      "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+      "target_sha256": "18ced89fbe6b5d62aeb46f4ab608392fa04fccab5977307862d8f4f6381087d1",
+      "adaptation": "据 BL02 的外部依赖与工程重开要求独立编写新目录复查方法及虚构贴图案例。",
+      "prior_adaptations": [
+        {
+          "source": "standards/可重建场景与镜头.md",
+          "source_sha256": "8c2d7a2aaf1f952315a8e4e2e190f3d93a3bae4b70097dd104ee8888cf0f9e94",
+          "source_version": "V1.0.0",
+          "target": "standards/可重建场景与镜头.md",
+          "target_sha256": "7d325eec4897cbc0645156f20842572a28b132d1a026829049db1b3960c61614",
+          "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+        }
+      ]
     },
     {
       "source": "standards/动作采样与渲染缓存.md",
