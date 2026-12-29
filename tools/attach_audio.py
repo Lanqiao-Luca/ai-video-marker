@@ -21,7 +21,7 @@ def attach(video,audio,output,offset,ffmpeg,fade_out=0):
     output.parent.mkdir(parents=True,exist_ok=True)
     filters=['-af',f'afade=t=out:st={v["duration"]-fade_out}:d={fade_out}'] if fade_out else []
     run([ffmpeg,'-v','error','-nostdin','-n','-i',video,'-ss',str(offset),'-i',audio,
-         '-map','0:v:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k',
+         '-map','0:V:0','-map','1:a:0','-c:v','copy','-c:a','aac','-b:a','192k',
          *filters,'-t',str(v['duration']),'-movflags','+faststart',output])
     data=dict(video_sha256=sha256(video),audio_sha256=sha256(audio),source_start=offset,
               source_end=offset+v['duration'],output_sha256=sha256(output),

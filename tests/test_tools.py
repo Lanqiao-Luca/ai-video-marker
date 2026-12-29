@@ -233,6 +233,37 @@ class MediaTests(unittest.TestCase):
         bad=inspect(self.video,self.ffmpeg,dict(frames=9))
         self.assertEqual(bad['status'],'FAIL')
 
+    def make_covered_audio(self):
+        audio=self.directory/'covered.m4a'
+        run([self.ffmpeg,'-v','error','-nostdin','-n','-f','lavfi','-i','anullsrc=r=16000:cl=mono:d=1',
+             '-f','lavfi','-i','color=c=red:s=128x96:r=1:d=1','-map','0:a','-map','1:v',
+             '-c:a','aac','-c:v','png','-disposition:v:0','attached_pic',audio])
+        return audio
+
+    def test_audio_cover_is_not_a_video_stream(self):
+        audio=self.make_covered_audio()
+        info=probe(audio,self.ffmpeg)
+        self.assertTrue(info['has_audio'])
+        self.assertFalse(info['has_video'])
+        with self.assertRaisesRegex(ValueError,'No video stream'):
+            inspect(audio,self.ffmpeg)
+        with self.assertRaises(RuntimeError):
+            decode_frames(audio,self.ffmpeg)
+
+    def test_video_with_larger_cover_keeps_its_picture_and_audio(self):
+        audio=self.make_covered_audio()
+        mixed=self.directory/'mixed.mp4'
+        run([self.ffmpeg,'-v','error','-nostdin','-n','-i',self.video,'-i',audio,
+             '-map','0:v','-map','1:a','-map','1:v','-c','copy',mixed])
+        expected=dict(width=64,height=48,frames=8,fps=8,audio=True)
+        replaced=self.directory/'replaced.mp4'
+        attach(mixed,audio,replaced,0,self.ffmpeg)
+        for video in (mixed,replaced):
+            with self.subTest(video=video.name):
+                result=inspect(video,self.ffmpeg,expected)
+                self.assertEqual(result['status'],'PASS',result['errors'])
+                self.assertEqual(result['actual']['audio_decode'],'PASS')
+
     def test_mismatched_manifest_is_rejected(self):
         manifest=self.directory/'run.json';report=self.directory/'report.json'
         manifest.write_text(json.dumps(dict(status='RENDERED',video_sha256='0'*64,expected={})))

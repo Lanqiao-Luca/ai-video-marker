@@ -45,7 +45,9 @@ def probe(path, ffmpeg):
         raise ValueError('Unable to read media: ' + log[-2000:])
     duration = re.search(r'Duration: (\d+):(\d+):(\d+(?:\.\d+)?)', log)
     seconds = (int(duration[1]) * 3600 + int(duration[2]) * 60 + float(duration[3])) if duration else None
-    video_line = next((line for line in log.splitlines() if 'Stream #' in line and 'Video:' in line), '')
+    # FFmpeg lists embedded cover art as Video, but excludes it from the V stream selector.
+    video_line = next((line for line in log.splitlines()
+                       if 'Stream #' in line and 'Video:' in line and '(attached pic)' not in line), '')
     audio_line = next((line for line in log.splitlines() if 'Stream #' in line and 'Audio:' in line), '')
     size = re.search(r'\b(\d{2,5})x(\d{2,5})\b', video_line)
     fps = re.search(r'(\d+(?:\.\d+)?) fps', video_line)
@@ -56,7 +58,7 @@ def probe(path, ffmpeg):
 
 
 def decode_frames(path, ffmpeg):
-    result = run([ffmpeg, '-v', 'error', '-nostdin', '-i', path, '-map', '0:v:0',
+    result = run([ffmpeg, '-v', 'error', '-nostdin', '-i', path, '-map', '0:V:0',
                   '-an', '-progress', 'pipe:1', '-nostats', '-f', 'null', '-'])
     counts = re.findall(r'^frame=(\d+)$', result.stdout, re.M)
     if not counts or 'progress=end' not in result.stdout:
