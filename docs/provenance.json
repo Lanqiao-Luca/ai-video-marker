@@ -56,8 +56,8 @@
       "source_sha256": "02d2930e0ba1f8a94092c26ad9b9c350e51b97be5795eb0997d18d169dc3d748",
       "source_version": "V1.0.4",
       "target": "standards/镜头空间与动态分镜.md",
-      "target_sha256": "9de0753f31b12ea15a4f502f2902a564da23def91396cda62cde192a04207c1a",
-      "adaptation": "沿用 AN03 目标画布与观看构图原则，增写以关键动作边界验证竖版裁切的虚构案例。",
+      "target_sha256": "69fa050dcfb1c7cb781c1126e2b5e443988e08ef21828b4a0890b96a450d9697",
+      "adaptation": "据 AN03 的空间关系与粗分镜检查要求，独立编写切镜方向复查及虚构机位案例。",
       "prior_adaptations": [
         {
           "source": "standards/镜头空间与动态分镜.md",
@@ -78,6 +78,14 @@
           "target": "standards/镜头空间与动态分镜.md",
           "target_sha256": "16aa0d37b198b49466f498ab58b5da77cc6ea98b0fabbd8894e5be87174704ba",
           "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+        },
+        {
+          "source": "standards/镜头空间与动态分镜.md",
+          "source_sha256": "02d2930e0ba1f8a94092c26ad9b9c350e51b97be5795eb0997d18d169dc3d748",
+          "source_version": "V1.0.4",
+          "target": "standards/镜头空间与动态分镜.md",
+          "target_sha256": "9de0753f31b12ea15a4f502f2902a564da23def91396cda62cde192a04207c1a",
+          "adaptation": "沿用 AN03 目标画布与观看构图原则，增写以关键动作边界验证竖版裁切的虚构案例。"
         }
       ]
     },
