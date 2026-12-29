@@ -1335,8 +1335,18 @@
       "source_sha256": "1e6c94ed29b5b4977439fa5b9a0bf6be40aa168e722e72908e08f640e9aeddc9",
       "source_version": "V1.0.2",
       "target": "standards/分层贴图与变形绑定.md",
-      "target_sha256": "cbc3f6eebc3b59f1eec6c0f10faa111b2f3bff0867621498d22f7de1fb3c3aa8",
-      "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+      "target_sha256": "b326649369b1eb34f972ef46511559721939ba6396deaaaa383c7633c46a54bd",
+      "adaptation": "依 BL01 通用透明边缘核对要求，独立编写黑白底合成复查与虚构样本。",
+      "prior_adaptations": [
+        {
+          "source": "standards/分层贴图与变形绑定.md",
+          "source_sha256": "1e6c94ed29b5b4977439fa5b9a0bf6be40aa168e722e72908e08f640e9aeddc9",
+          "source_version": "V1.0.2",
+          "target": "standards/分层贴图与变形绑定.md",
+          "target_sha256": "cbc3f6eebc3b59f1eec6c0f10faa111b2f3bff0867621498d22f7de1fb3c3aa8",
+          "adaptation": "0.6.0选择性公开适配：通用Blender有限动画/迭代与框架数据边界，去除私人专用方法、案例参数/源工程及运行结论；方法/空表不代表制作已执行"
+        }
+      ]
     },
     {
       "source": "standards/可重建场景与镜头.md",
