@@ -206,6 +206,20 @@ class PixelTests(unittest.TestCase):
         self.assertNotEqual(before,modified.frame(12)[0].tobytes())
         self.assertEqual(before,original.frame(12)[0].tobytes())
 
+    def test_baseline_requires_one_hash_per_frame(self):
+        scene=ROOT/'examples/pixel/scene.json'
+        data=json.loads((ROOT/'examples/pixel/source-frame-baseline.json').read_text(encoding='utf-8'))
+        hashes=data['frame_rgb_sha256']
+        with tempfile.TemporaryDirectory() as temporary:
+            baseline=Path(temporary)/'baseline.json'
+            for case,values in [('empty',[]),('truncated',hashes[:-1]),('extra',hashes+hashes[:1]),
+                                ('wrong type','x'*len(hashes))]:
+                with self.subTest(case=case):
+                    data['frame_rgb_sha256']=values
+                    baseline.write_text(json.dumps(data),encoding='utf-8')
+                    with self.assertRaisesRegex(ValueError,'frame_rgb_sha256'):
+                        verify(scene,baseline)
+
     def test_all_original_frames_and_drawing_functions_are_preserved(self):
         result=verify(ROOT/'examples/pixel/scene.json',ROOT/'examples/pixel/source-frame-baseline.json')
         self.assertEqual(result['status'],'PASS')
