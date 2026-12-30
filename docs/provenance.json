@@ -206,8 +206,18 @@
       "source": "standards/制作验证与阶段验收.md",
       "source_sha256": "443086b6f11f4e9a9a39d3a968290fac59394d21171516cc337549747d13b857",
       "target": "standards/制作验证与阶段验收.md",
-      "target_sha256": "4c3d56a2108f95671edbcb460f7d51c96c2a0532a75e85e6ed1b0053746f8167",
-      "adaptation": "公开适配；保留制作方法和候选身份，移除个人事实、历史案例依赖及私有治理运行接口"
+      "target_sha256": "afc2f9afdf991ae5371d8eafac6f44ee9d344e6b1ea9b3eb1cd81b2c7ebeafd4",
+      "adaptation": "依据 AN07 的导出验收与时间口径原则，独立编写逐帧显示时间戳检查及两组虚构时间。",
+      "prior_adaptations": [
+        {
+          "source": "standards/制作验证与阶段验收.md",
+          "source_sha256": "443086b6f11f4e9a9a39d3a968290fac59394d21171516cc337549747d13b857",
+          "target": "standards/制作验证与阶段验收.md",
+          "target_sha256": "4c3d56a2108f95671edbcb460f7d51c96c2a0532a75e85e6ed1b0053746f8167",
+          "adaptation": "公开适配；保留制作方法和候选身份，移除个人事实、历史案例依赖及私有治理运行接口"
+        }
+      ],
+      "source_version": "V1.1.2"
     },
     {
       "source": "standards/审核交接与定向复核.md",
