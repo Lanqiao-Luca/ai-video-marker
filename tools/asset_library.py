@@ -48,8 +48,9 @@ def verify(root=ROOT,pack_id=None):
         if len(manifest['files'])!=p['image_count']:errors.append(p['id']+': image count mismatch')
         for f in manifest['files']:
             name=f['file'];label=p['id']+'/'+name
-            if name in seen:errors.append(label+': duplicate image');continue
-            seen.add(name);path=child(base,name);count+=1
+            path=child(base,name)
+            if path in seen:errors.append(label+': duplicate image');continue
+            seen.add(path);count+=1
             if not path.is_file():errors.append(label+': missing image');continue
             content=path.read_bytes();total+=len(content)
             if hashlib.sha256(content).hexdigest()!=f['sha256']:errors.append(label+': SHA mismatch');continue

@@ -1,4 +1,5 @@
 """Behavior of the imported image library and offline preview entry."""
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -65,6 +66,21 @@ class AssetLibraryTests(unittest.TestCase):
             out=Path(temp)/'should-not-exist.png'
             with self.assertRaises(ValueError):preview('not-a-pack',out)
             self.assertFalse(out.exists())
+
+    def test_duplicate_image_paths_are_counted_only_once(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);base=root/'assets/images/demo';base.mkdir(parents=True)
+            image=base/'image.png'
+            Image.new('RGB',(1,1)).save(image)
+            entry={'file':'image.png','sha256':hashlib.sha256(image.read_bytes()).hexdigest(),'size':[1,1]}
+            pack={'id':'demo','manifest':'demo/manifest.json','image_count':2}
+            (base.parent/'catalog.json').write_text(json.dumps({'license':'MIT','packs':[pack],'image_count':2}))
+            manifest={'id':'demo','license':'MIT','files':[entry,dict(entry,file='./image.png')]}
+            (base/'manifest.json').write_text(json.dumps(manifest))
+            result=verify(root)
+            self.assertEqual(result['status'],'FAIL')
+            self.assertIn('demo/./image.png: duplicate image',result['errors'])
+            self.assertEqual((result['images'],result['bytes']),(1,image.stat().st_size))
 
     def test_changed_image_is_reported_without_claiming_pass(self):
         with tempfile.TemporaryDirectory() as temp:
