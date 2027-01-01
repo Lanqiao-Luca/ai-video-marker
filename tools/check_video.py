@@ -28,20 +28,39 @@ def inspect(video,ffmpeg,expected=None):
         full_realtime_review='NOT_RUN',audio_listening='NOT_RUN',adoption='PENDING')
 
 
+def validate_expected(expected):
+    """A render manifest must provide all six specifications written by render_pixel."""
+    if not isinstance(expected,dict):
+        raise ValueError("Manifest field 'expected' must be an object.")
+    for key in ('width','height','frames'):
+        value=expected.get(key)
+        if type(value) is not int or value<=0:
+            raise ValueError(f'Manifest expected.{key} must be a positive integer.')
+    for key in ('fps','duration'):
+        value=expected.get(key)
+        if type(value) not in (int,float) or not 0 < value <= sys.float_info.max:
+            raise ValueError(f'Manifest expected.{key} must be a finite positive number.')
+    if not isinstance(expected.get('audio'),bool):
+        raise ValueError('Manifest expected.audio must be a boolean.')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('video',type=Path)
-    parser.add_argument('--manifest',type=Path)
+    parser.add_argument('--manifest',type=Path,
+        help='Completed run.json with width, height, frames, fps, duration and audio in expected.')
     parser.add_argument('--out',type=Path)
     parser.add_argument('--ffmpeg')
     args=parser.parse_args()
     if args.out and args.out.exists():raise FileExistsError('Report already exists; choose a new path.')
-    expected={};manifest=None
+    expected={}
     if args.manifest:
         manifest=json.loads(args.manifest.read_text(encoding='utf-8'))
-        if manifest.get('status')!='RENDERED':raise ValueError('Manifest is not a completed render.')
+        if not isinstance(manifest,dict) or manifest.get('status')!='RENDERED':
+            raise ValueError('Manifest is not a completed render.')
         if manifest.get('video_sha256')!=sha256(args.video):raise ValueError('Video SHA does not match the render manifest.')
-        expected=manifest['expected']
+        expected=manifest.get('expected')
+        validate_expected(expected)
     result=inspect(args.video,ffmpeg_path(args.ffmpeg),expected)
     if args.out:
         args.out.parent.mkdir(parents=True,exist_ok=True)
