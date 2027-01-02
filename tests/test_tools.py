@@ -9,6 +9,8 @@ import shutil
 import unittest
 import wave
 
+from PIL import Image
+
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
 from attach_audio import attach
@@ -277,6 +279,20 @@ class MediaTests(unittest.TestCase):
                 result=inspect(video,self.ffmpeg,expected)
                 self.assertEqual(result['status'],'PASS',result['errors'])
                 self.assertEqual(result['actual']['audio_decode'],'PASS')
+
+    def test_contact_sheet_samples_the_first_video_even_when_another_is_default(self):
+        mixed=self.directory/'two-tracks.mp4'
+        run([self.ffmpeg,'-v','error','-nostdin','-n','-i',self.video,
+             '-f','lavfi','-i','color=c=red:s=128x96:r=8:d=1','-map','0:v','-map','1:v',
+             '-c:v:0','copy','-c:v:1','libx264','-disposition:v:0','0','-disposition:v:1','default',mixed])
+        out=self.directory/'review'
+        run([sys.executable,'-B',ROOT/'tools/contact_sheet.py',mixed,'--out',out,
+             '--times','0.5','--ffmpeg',self.ffmpeg])
+        with Image.open(out/'frame-00.png') as frame:
+            self.assertEqual(frame.size,(64,48))
+        with Image.open(out/'contact-sheet.png') as sheet:
+            red,_,blue=sheet.getpixel((160,120))
+            self.assertGreater(blue,red)
 
     def test_mismatched_manifest_is_rejected(self):
         manifest=self.directory/'run.json';report=self.directory/'report.json'

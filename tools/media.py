@@ -70,7 +70,7 @@ def decode_frames(path, ffmpeg):
 
 def extract_frame(path, second, output, ffmpeg):
     run([ffmpeg, '-v', 'error', '-nostdin', '-n', '-ss', str(second), '-i', path,
-         '-frames:v', '1', str(output)])
+         '-map', '0:V:0', '-frames:v', '1', str(output)])
 
 
 def decode_audio(path, ffmpeg):
