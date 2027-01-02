@@ -56,8 +56,8 @@
       "source_sha256": "02d2930e0ba1f8a94092c26ad9b9c350e51b97be5795eb0997d18d169dc3d748",
       "source_version": "V1.0.4",
       "target": "standards/镜头空间与动态分镜.md",
-      "target_sha256": "69fa050dcfb1c7cb781c1126e2b5e443988e08ef21828b4a0890b96a450d9697",
-      "adaptation": "据 AN03 的空间关系与粗分镜检查要求，独立编写切镜方向复查及虚构机位案例。",
+      "target_sha256": "5d0f059c729d0cfb5991250ca1f69211d945ec7ca8c199fb580054372d72670a",
+      "adaptation": "依据 AN03 的目标画布与文字可读性原则，独立编写背景明暗变化时的字幕对比度复核和虚构色样。",
       "prior_adaptations": [
         {
           "source": "standards/镜头空间与动态分镜.md",
@@ -86,6 +86,14 @@
           "target": "standards/镜头空间与动态分镜.md",
           "target_sha256": "9de0753f31b12ea15a4f502f2902a564da23def91396cda62cde192a04207c1a",
           "adaptation": "沿用 AN03 目标画布与观看构图原则，增写以关键动作边界验证竖版裁切的虚构案例。"
+        },
+        {
+          "source": "standards/镜头空间与动态分镜.md",
+          "source_sha256": "02d2930e0ba1f8a94092c26ad9b9c350e51b97be5795eb0997d18d169dc3d748",
+          "source_version": "V1.0.4",
+          "target": "standards/镜头空间与动态分镜.md",
+          "target_sha256": "69fa050dcfb1c7cb781c1126e2b5e443988e08ef21828b4a0890b96a450d9697",
+          "adaptation": "据 AN03 的空间关系与粗分镜检查要求，独立编写切镜方向复查及虚构机位案例。"
         }
       ]
     },
