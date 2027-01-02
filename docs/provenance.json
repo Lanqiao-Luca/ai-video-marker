@@ -139,8 +139,8 @@
       "source": "standards/声音色彩与交付验收.md",
       "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
       "target": "standards/声音色彩与交付验收.md",
-      "target_sha256": "12b5b23873a2639cbf6d9c8e6491d886aa1de65bdf3543ecab5dd8c02e14cee6",
-      "adaptation": "沿用 AN05 的分轨及最终混音复测原则，独立编写对白剪接环境底声核对及虚构短窗电平。",
+      "target_sha256": "692b3a49b538e8cb5da6aa1aa8044d8f9a9fd08f56202d6cb057952b64f8a33c",
+      "adaptation": "沿用 AN05 的单源事件和时间基准，独立编写分段字幕换算、裁切边界与虚构时间示例。",
       "previous_baseline": {
         "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
         "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
@@ -213,6 +213,18 @@
           "target": "standards/声音色彩与交付验收.md",
           "target_sha256": "53bedce85811cebad6d34df4cefdc7ff7731eb7c3bb15d05847165abdecb8572",
           "adaptation": "依据 AN05 的最终编码音轨复测原则，独立编写多音轨的语言、实际内容和默认轨验收及虚构示例。",
+          "previous_baseline": {
+            "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
+            "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
+          },
+          "source_version": "V1.0.3"
+        },
+        {
+          "source": "standards/声音色彩与交付验收.md",
+          "source_sha256": "22b8bcf15be8104446df0da8593f98e01ecc4b7251dabdba0c5b43ee22c9e568",
+          "target": "standards/声音色彩与交付验收.md",
+          "target_sha256": "12b5b23873a2639cbf6d9c8e6491d886aa1de65bdf3543ecab5dd8c02e14cee6",
+          "adaptation": "沿用 AN05 的分轨及最终混音复测原则，独立编写对白剪接环境底声核对及虚构短窗电平。",
           "previous_baseline": {
             "source_sha256": "5fad0cfb6a2d626d13adc93f332e36868eb3fde7b00630e3c427504d6ec63262",
             "target_sha256": "98d58d804d9401f7aecd37ceb02d4e6b3366f3b12a348225b43367787aab2652"
